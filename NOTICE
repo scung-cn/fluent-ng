@@ -1,0 +1,12 @@
+Fluent NG
+Copyright 2026 Fluent NG contributors
+
+Fluent NG is an independent, community-maintained Angular component library.
+
+Fluent, Fluent 2, Microsoft, and related names, logos, and trademarks are the
+property of Microsoft Corporation. Fluent NG is not affiliated with,
+endorsed by, or sponsored by Microsoft.
+
+This repository contains an independent implementation based on publicly
+available design guidance and API documentation. It does not include or
+redistribute source code from Microsoft's Fluent UI React packages.

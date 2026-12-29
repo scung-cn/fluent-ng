@@ -1,0 +1,11 @@
+@import '../../fluent-ng/src/lib/tokens/fluent-tokens.css';
+
+html, body, .cdk-overlay-container, .fluent-overlay-host {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--colorNeutralBackground2);
+  color: var(--colorNeutralForeground1);
+  font-family: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+}
+

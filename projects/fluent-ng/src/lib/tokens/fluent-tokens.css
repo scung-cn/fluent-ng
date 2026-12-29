@@ -1,0 +1,308 @@
+:root,
+.fluent-theme-light {
+  --fontFamilyBase: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+  --fontFamilyNumeric: "Segoe UI Variable", "Segoe UI", sans-serif;
+  --fontSizeBase100: 10px;
+  --fontSizeBase200: 12px;
+  --fontSizeBase300: 14px;
+  --fontSizeBase400: 16px;
+  --fontSizeBase500: 20px;
+  --fontSizeBase600: 24px;
+  --fontSizeHero700: 28px;
+  --fontSizeHero800: 32px;
+  --fontSizeHero900: 40px;
+  --fontWeightRegular: 400;
+  --fontWeightMedium: 500;
+  --fontWeightSemibold: 600;
+  --fontWeightBold: 700;
+  --lineHeightBase100: 14px;
+  --lineHeightBase200: 16px;
+  --lineHeightBase300: 20px;
+  --lineHeightBase400: 22px;
+  --lineHeightBase500: 28px;
+  --lineHeightBase600: 32px;
+
+  --spacingHorizontalXXS: 2px;
+  --spacingHorizontalXS: 4px;
+  --spacingHorizontalSNudge: 6px;
+  --spacingHorizontalS: 8px;
+  --spacingHorizontalMNudge: 10px;
+  --spacingHorizontalM: 12px;
+  --spacingHorizontalL: 16px;
+  --spacingHorizontalXL: 20px;
+  --spacingHorizontalXXL: 24px;
+  --spacingHorizontalXXXL: 32px;
+  --spacingVerticalXXS: 2px;
+  --spacingVerticalXS: 4px;
+  --spacingVerticalSNudge: 6px;
+  --spacingVerticalS: 8px;
+  --spacingVerticalMNudge: 10px;
+  --spacingVerticalM: 12px;
+  --spacingVerticalL: 16px;
+  --spacingVerticalXL: 20px;
+  --spacingVerticalXXL: 24px;
+  --spacingVerticalXXXL: 32px;
+
+  --borderRadiusNone: 0;
+  --borderRadiusSmall: 2px;
+  --borderRadiusMedium: 4px;
+  --borderRadiusLarge: 6px;
+  --borderRadiusXLarge: 8px;
+  --borderRadiusCircular: 10000px;
+  --strokeWidthThin: 1px;
+  --strokeWidthThick: 2px;
+  --strokeWidthThicker: 3px;
+  --strokeWidthThickest: 4px;
+
+  --durationUltraFast: 0.05s;
+  --durationFaster: 0.1s;
+  --durationFast: 0.15s;
+  --durationNormal: 0.2s;
+  --durationSlow: 0.3s;
+  --curveEasyEase: cubic-bezier(0.33, 0, 0.67, 1);
+  --curveDecelerateMid: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --curveAccelerateMid: cubic-bezier(0.8, 0, 0.9, 0.1);
+
+  --shadow2: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
+  --shadow4: 0 0 2px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.14);
+  --shadow8: 0 0 2px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.14);
+  --shadow16: 0 0 2px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.14);
+  --shadow28: 0 0 2px rgba(0, 0, 0, 0.12), 0 14px 28px rgba(0, 0, 0, 0.14);
+
+  --colorNeutralBackground1: #ffffff;
+  --colorNeutralBackground1Hover: #f5f5f5;
+  --colorNeutralBackground1Pressed: #e0e0e0;
+  --colorNeutralBackground1Selected: #e0e0e0;
+  --colorNeutralBackground2: #fafafa;
+  --colorNeutralBackground3: #f5f5f5;
+  --colorNeutralBackground3Hover: #ebebeb;
+  --colorNeutralBackground3Pressed: #d6d6d6;
+  --colorNeutralBackground4: #f0f0f0;
+  --colorNeutralBackground4Hover: #fafafa;
+  --colorNeutralBackground4Pressed: #f5f5f5;
+  --colorNeutralBackground5: #ebebeb;
+  --colorNeutralBackgroundDisabled: #f0f0f0;
+  --colorNeutralForeground1: #242424;
+  --colorNeutralForeground1Hover: #242424;
+  --colorNeutralForeground2: #424242;
+  --colorNeutralForeground2Hover: #242424;
+  --colorNeutralForeground3: #616161;
+  --colorNeutralForeground4: #707070;
+  --colorNeutralForegroundDisabled: #bdbdbd;
+  --colorNeutralForegroundOnBrand: #ffffff;
+  --colorNeutralStroke1: #d1d1d1;
+  --colorNeutralStroke1Hover: #c7c7c7;
+  --colorNeutralStroke1Pressed: #b3b3b3;
+  --colorNeutralStrokeAccessible: #616161;
+  --colorNeutralStrokeAccessibleHover: #575757;
+  --colorNeutralStrokeAccessiblePressed: #4d4d4d;
+  --colorNeutralStrokeDisabled: #e0e0e0;
+  --colorNeutralStencil1: #e0e0e0;
+  --colorNeutralStencil2: #f5f5f5;
+  --colorSubtleBackground: transparent;
+  --colorSubtleBackgroundHover: #f5f5f5;
+  --colorSubtleBackgroundPressed: #e0e0e0;
+  --colorSubtleBackgroundSelected: #e0e0e0;
+  --colorTransparentBackground: transparent;
+  --colorTransparentBackgroundHover: transparent;
+  --colorTransparentBackgroundPressed: transparent;
+  --colorTransparentStroke: transparent;
+  --colorTransparentStrokeInteractive: transparent;
+
+  --colorBrandBackground: #0f6cbd;
+  --colorBrandBackgroundHover: #115ea3;
+  --colorBrandBackgroundPressed: #0c3b5e;
+  --colorBrandBackgroundSelected: #0c3b5e;
+  --colorBrandForeground1: #0f6cbd;
+  --colorBrandForeground1Hover: #115ea3;
+  --colorBrandForeground1Pressed: #0c3b5e;
+  --colorBrandForeground2: #115ea3;
+  --colorBrandStroke1: #0f6cbd;
+  --colorBrandStroke2: #c7e0f4;
+  --colorCompoundBrandForeground1: #0f6cbd;
+  --colorCompoundBrandBackground: #0f6cbd;
+  --colorCompoundBrandStroke: #0f6cbd;
+  --colorCompoundBrandStrokeHover: #115ea3;
+  --colorCompoundBrandStrokePressed: #0f548c;
+
+  --colorPaletteRedBackground1: #fdf3f4;
+  --colorPaletteRedBackground2: #f1bbbc;
+  --colorPaletteRedBackground3: #d13438;
+  --colorPaletteRedForeground1: #bc2f32;
+  --colorPaletteRedForeground3: #d13438;
+  --colorPaletteRedBorder1: #f1bbbc;
+  --colorPaletteRedBorder2: #d13438;
+  --colorPaletteGreenBackground1: #f1f9f1;
+  --colorPaletteGreenForeground1: #0e700e;
+  --colorPaletteGreenBackground3: #107c10;
+  --colorPaletteYellowBackground1: #fff8e5;
+  --colorPaletteYellowForeground1: #9a6700;
+  --colorPaletteYellowBackground3: #fde300;
+  --colorPaletteDarkOrangeBackground1: #fdf4f0;
+  --colorPaletteDarkOrangeForeground1: #c43501;
+  --colorPaletteDarkOrangeBackground3: #c43501;
+  --colorPaletteBlueBackground1: #eff6fc;
+  --colorPaletteBlueForeground1: #0f6cbd;
+  --colorPaletteBlueBackground3: #0f6cbd;
+
+  --colorStrokeFocus1: #ffffff;
+  --colorStrokeFocus2: #000000;
+  --colorShadowAmbient: rgba(0, 0, 0, 0.14);
+  --colorShadowKey: rgba(0, 0, 0, 0.12);
+}
+
+.fluent-theme-dark {
+  --colorNeutralBackground1: #292929;
+  --colorNeutralBackground1Hover: #3d3d3d;
+  --colorNeutralBackground1Pressed: #1f1f1f;
+  --colorNeutralBackground1Selected: #404040;
+  --colorNeutralBackground2: #1f1f1f;
+  --colorNeutralBackground3: #141414;
+  --colorNeutralBackground3Hover: #292929;
+  --colorNeutralBackground3Pressed: #0a0a0a;
+  --colorNeutralBackground4: #0a0a0a;
+  --colorNeutralBackground4Hover: #1f1f1f;
+  --colorNeutralBackground4Pressed: #000000;
+  --colorNeutralBackground5: #000000;
+  --colorNeutralBackgroundDisabled: #141414;
+  --colorNeutralForeground1: #ffffff;
+  --colorNeutralForeground1Hover: #ffffff;
+  --colorNeutralForeground2: #d6d6d6;
+  --colorNeutralForeground2Hover: #ffffff;
+  --colorNeutralForeground3: #adadad;
+  --colorNeutralForeground4: #999999;
+  --colorNeutralForegroundDisabled: #5c5c5c;
+  --colorNeutralForegroundOnBrand: #ffffff;
+  --colorNeutralStroke1: #666666;
+  --colorNeutralStroke1Hover: #757575;
+  --colorNeutralStroke1Pressed: #6b6b6b;
+  --colorNeutralStrokeAccessible: #adadad;
+  --colorNeutralStrokeAccessibleHover: #bdbdbd;
+  --colorNeutralStrokeAccessiblePressed: #b3b3b3;
+  --colorNeutralStrokeDisabled: #424242;
+  --colorNeutralStencil1: #404040;
+  --colorNeutralStencil2: #292929;
+  --colorSubtleBackground: transparent;
+  --colorSubtleBackgroundHover: #383838;
+  --colorSubtleBackgroundPressed: #404040;
+  --colorSubtleBackgroundSelected: #404040;
+  --colorBrandBackground: #4cc2ff;
+  --colorBrandBackgroundHover: #77d1ff;
+  --colorBrandBackgroundPressed: #2899d6;
+  --colorBrandBackgroundSelected: #2899d6;
+  --colorBrandForeground1: #4cc2ff;
+  --colorBrandForeground1Hover: #77d1ff;
+  --colorBrandForeground1Pressed: #2899d6;
+  --colorBrandForeground2: #4cc2ff;
+  --colorBrandStroke1: #4cc2ff;
+  --colorBrandStroke2: #1f4d69;
+  --colorCompoundBrandForeground1: #4cc2ff;
+  --colorCompoundBrandBackground: #4cc2ff;
+  --colorCompoundBrandStroke: #479ef5;
+  --colorCompoundBrandStrokeHover: #62abf5;
+  --colorCompoundBrandStrokePressed: #2886de;
+  --colorPaletteRedBackground1: #3a1c1e;
+  --colorPaletteRedBackground2: #751d1f;
+  --colorPaletteRedBackground3: #d13438;
+  --colorPaletteRedForeground1: #e37d80;
+  --colorPaletteRedForeground3: #d13438;
+  --colorPaletteRedBorder1: #d13438;
+  --colorPaletteRedBorder2: #e37d80;
+  --colorPaletteGreenBackground1: #17331d;
+  --colorPaletteGreenForeground1: #6fcf6f;
+  --colorPaletteGreenBackground3: #107c10;
+  --colorPaletteYellowBackground1: #3b3116;
+  --colorPaletteYellowForeground1: #fde300;
+  --colorPaletteYellowBackground3: #fde300;
+  --colorPaletteDarkOrangeBackground1: #3b2418;
+  --colorPaletteDarkOrangeForeground1: #ff9966;
+  --colorPaletteDarkOrangeBackground3: #c43501;
+  --colorPaletteBlueBackground1: #142b3f;
+  --colorPaletteBlueForeground1: #4cc2ff;
+  --colorPaletteBlueBackground3: #0f6cbd;
+  --colorStrokeFocus1: #000000;
+  --colorStrokeFocus2: #ffffff;
+}
+
+.fluent-theme-high-contrast {
+  --colorNeutralBackground1: #000000;
+  --colorNeutralBackground1Hover: #000000;
+  --colorNeutralBackground1Pressed: #000000;
+  --colorNeutralBackground2: #000000;
+  --colorNeutralBackground3: #000000;
+  --colorNeutralBackground3Hover: #000000;
+  --colorNeutralBackground3Pressed: #000000;
+  --colorNeutralBackground4: #000000;
+  --colorNeutralBackground4Hover: #000000;
+  --colorNeutralBackground4Pressed: #000000;
+  --colorNeutralBackgroundDisabled: #000000;
+  --colorNeutralForeground1: #ffffff;
+  --colorNeutralForeground1Hover: #ffffff;
+  --colorNeutralForeground2: #ffffff;
+  --colorNeutralForeground3: #ffffff;
+  --colorNeutralForeground4: #ffffff;
+  --colorNeutralForegroundDisabled: #7f7f7f;
+  --colorNeutralForegroundOnBrand: #ffffff;
+  --colorNeutralStroke1: #ffffff;
+  --colorNeutralStroke1Hover: #ffffff;
+  --colorNeutralStroke1Pressed: #ffffff;
+  --colorNeutralStrokeAccessible: #ffffff;
+  --colorNeutralStrokeAccessibleHover: #ffffff;
+  --colorNeutralStrokeAccessiblePressed: #ffffff;
+  --colorNeutralStrokeDisabled: #7f7f7f;
+  --colorBrandBackground: #ffffff;
+  --colorBrandBackgroundHover: #ffffff;
+  --colorBrandBackgroundPressed: #ffffff;
+  --colorBrandForeground1: #ffffff;
+  --colorBrandForeground1Hover: #ffffff;
+  --colorBrandForeground1Pressed: #ffffff;
+  --colorBrandStroke1: #ffffff;
+  --colorCompoundBrandStroke: #ffffff;
+  --colorCompoundBrandStrokeHover: #ffffff;
+  --colorCompoundBrandStrokePressed: #ffffff;
+  --colorStrokeFocus1: #000000;
+  --colorStrokeFocus2: #ffffff;
+  --colorPaletteRedBackground3: #ff0000;
+  --colorPaletteRedForeground1: #ff99a4;
+  --colorPaletteRedBorder2: #ff0000;
+  --colorPaletteGreenForeground1: #6fcf6f;
+  --colorPaletteYellowForeground1: #fde300;
+  --colorPaletteDarkOrangeForeground1: #ff9966;
+}
+
+.fluent-provider {
+  font-family: var(--fontFamilyBase);
+  font-size: var(--fontSizeBase300);
+  line-height: var(--lineHeightBase300);
+  color: var(--colorNeutralForeground1);
+  background-color: var(--colorNeutralBackground1);
+  box-sizing: border-box;
+}
+
+.fluent-provider *,
+.fluent-provider *::before,
+.fluent-provider *::after {
+  box-sizing: border-box;
+}
+
+.fluent-focus-ring:focus-visible {
+  outline: var(--strokeWidthThick) solid var(--colorStrokeFocus2);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--colorStrokeFocus1);
+}
+
+@keyframes fluent-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fluent-skeleton-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@keyframes fluent-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}

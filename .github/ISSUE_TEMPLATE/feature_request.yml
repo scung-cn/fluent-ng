@@ -1,0 +1,50 @@
+name: Feature request
+description: Propose a component, API, documentation, or tooling improvement.
+title: '[Feature]: '
+labels:
+  - enhancement
+  - needs triage
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or contributor problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the API, behavior, and design references.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - New component
+        - Existing component API
+        - Accessibility
+        - Design tokens or theming
+        - Showcase or documentation
+        - Build, release, or tooling
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Fluent or design reference
+      description: Link to relevant public design guidance.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow this project's Code of Conduct.
+          required: true

@@ -1,0 +1,76 @@
+name: Bug report
+description: Report reproducible incorrect behavior or an accessibility defect.
+title: '[Bug]: '
+labels:
+  - bug
+  - needs triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Remove secrets and personal data before submitting.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and why is it incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide a minimal repository, StackBlitz, or precise steps.
+      placeholder: |
+        1. Open ...
+        2. Focus ...
+        3. Press ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: Fluent NG version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: angular-version
+    attributes:
+      label: Angular version
+      placeholder: 22.2.2
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      multiple: true
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - Other
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility details
+      description: Include keyboard, focus, ARIA, or screen-reader information when relevant.
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow this project's Code of Conduct.
+          required: true
